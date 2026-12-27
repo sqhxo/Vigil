@@ -1,0 +1,2 @@
+models:
+  device: "cuda:0"

@@ -1,0 +1,22 @@
+models:
+  device: "cpu"
+
+falls:
+  lying_min_angle: 40
+  max_stationary_transition_s: 1.2
+  stationary_shift_ratio: 0.05
+  early_ankle_lift_ratio: 0.15
+  min_early_ankle_lift_s: 0.15
+  min_arm_support_s: 0.35
+  arm_support_floor_ratio: 0.18
+  continue_oblique_lying: true
+  allow_low_wide_lying: true
+  allow_lying_drop: true
+  allow_crop_recovery: true
+  allow_anchored_collapse: true
+  allow_early_confirmation: true
+  allow_occluded_descent: true
+  allow_rapid_descent: true
+  occlusion_wait_s: 1.0
+  allow_lateral_descent: true
+  allow_phase_guards: true

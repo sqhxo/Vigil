@@ -1,0 +1,11 @@
+# data/demo/store-aisle-detection.mp4
+crowd:
+  min_people: 4
+  min_duration_s: 3
+
+rules:
+  - name: Crowd in the aisle
+    conditions:
+      - objects: {classes: [person], min_count: 4}
+    min_duration_s: 3
+    cooldown_s: 20

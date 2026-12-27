@@ -1,0 +1,15 @@
+# data/demo/person-bicycle-car-detection.mp4
+zones:
+  - name: entrance
+    polygon: [[0.0, 0.25], [0.35, 0.25], [0.35, 0.75], [0.0, 0.75]]
+
+rules:
+  - name: Vehicle at entrance
+    conditions:
+      - objects: {classes: [car, truck, bus, motorcycle], zone: entrance}
+    min_duration_s: 0.5
+  - name: Person or bicycle at entrance
+    match: any
+    conditions:
+      - objects: {classes: [person], zone: entrance}
+      - objects: {classes: [bicycle], zone: entrance}

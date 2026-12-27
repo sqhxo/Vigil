@@ -1,0 +1,6 @@
+models:
+  device: "cuda:0"
+falls:
+  trajectory_model: models/trajectory.npz
+  model_threshold: 0.65
+  model_min_s: 0.15

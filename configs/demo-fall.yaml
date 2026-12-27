@@ -1,0 +1,4 @@
+rules:
+  - name: Possible fall
+    conditions:
+      - fall: {}

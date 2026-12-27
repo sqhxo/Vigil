@@ -1,0 +1,21 @@
+# data/demo/worker-zone-detection.mp4 — polygons use normalized frame coordinates (0..1).
+zones:
+  - name: hazard
+    polygon: [[0.52, 0.47], [1.0, 0.47], [1.0, 1.0], [0.22, 1.0]]
+    classes: [person]
+
+rules:
+  - name: Person in hazard zone
+    conditions:
+      - objects: {classes: [person], zone: hazard}
+    min_duration_s: 1
+    cooldown_s: 10
+  - name: Two people with one in hazard zone
+    match: all
+    conditions:
+      - objects: {classes: [person], min_count: 2}
+      - objects: {classes: [person], zone: hazard}
+    min_duration_s: 1
+  - name: Person fell
+    conditions:
+      - fall: {}
